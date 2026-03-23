@@ -102,8 +102,8 @@ python app.py
 ```
 
 Откройте в браузере:
-- `http://localhost:3333` — файловый обозреватель
-- `http://localhost:3333/chat` — AI чат-бот
+- `http://localhost:2345` — файловый обозреватель
+- `http://localhost:2345/chat` — AI чат-бот
 
 ---
 
@@ -128,11 +128,11 @@ file-archive/
 
 | Параметр | Описание | По умолчанию |
 |---|---|---|
-| `PORT` | Порт сервера | `3333` |
+| `PORT` | Порт сервера | `2345` |
 | `HOST` | Хост (`0.0.0.0` — все, `127.0.0.1` — локально) | `0.0.0.0` |
 | `ROOT_FOLDER` | Путь к папке с файлами | `./files` |
 | `LLM_BASE_URL` | URL API LM Studio | `http://localhost:1234/v1` |
-| `LLM_MODEL` | Название модели | `qwen3-8b` |
+| `LLM_MODEL` | Название модели | `qwen3.5-9b` |
 | `IS_THINKING_MODEL` | Фильтровать `<think>` теги | `True` |
 | `MAX_CONTEXT_MESSAGES` | Макс. сообщений в контексте чата | `30` |
 | `MAX_FILE_SIZE_GB` | Лимит на скачивание | `5` ГБ |
@@ -204,7 +204,7 @@ python indexer.py --reindex-all
 
 **Бот не находит файлы**
 - Убедитесь что индексация прошла успешно: `python indexer.py`
-- Проверьте БД: `http://localhost:3333/api/stats`
+- Проверьте БД: `http://localhost:2345/api/stats`
 - Попробуйте другие ключевые слова или спросите «какие предметы есть»
 
 **Ошибка подключения к LM Studio**

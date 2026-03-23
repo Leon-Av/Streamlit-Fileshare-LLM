@@ -46,8 +46,7 @@
 ### 1. Клонировать репозиторий
 
 ```bash
-git clone https://github.com/your-username/file-archive.git
-cd file-archive
+git clone https://github.com/Leon-Av/Streamlit-Fileshare-LLM
 ```
 
 ### 2. Установить зависимости
@@ -65,7 +64,7 @@ pip install -r requirements.txt
 LLM_BASE_URL = "http://localhost:1234/v1"
 
 # Название модели (как отображается в LM Studio)
-LLM_MODEL = "qwen3-8b"
+LLM_MODEL = "qwen3.5-9b"
 
 # Думающая модель (фильтровать <think> теги)
 IS_THINKING_MODEL = True
@@ -74,7 +73,7 @@ IS_THINKING_MODEL = True
 ROOT_FOLDER = "./files"
 
 # Порт сервера
-PORT = 3333
+PORT = 2345
 ```
 
 ### 4. Подготовить файлы
